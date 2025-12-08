@@ -1,16 +1,16 @@
-# Geometric Pattern Generator
+# Simple Calculator
 
-A beautiful, interactive web application that generates geometric patterns with customizable shapes, colors, and effects. Built with vanilla JavaScript - no frameworks, no build tools, no dependencies!
+A clean, modern calculator web application built with vanilla JavaScript. Designed to be easily expandable with new features and operations.
 
 ## Features
 
-- **5 Shape Types**: Circles, Squares, Triangles, Hexagons, and Stars
-- **5 Color Schemes**: Random, Gradient, Monochrome, Complementary, and Pastel
-- **Interactive Controls**: Adjust density, size, and spacing in real-time
-- **Animation Effects**: Watch patterns fade in smoothly
-- **Symmetry Mode**: Create mirror patterns
-- **Pattern Presets**: 8 pre-configured beautiful patterns
-- **Export**: Save your creations as PNG images
+- **Basic Operations**: Addition, subtraction, multiplication, division
+- **Percentage Calculation**: Convert numbers to percentages
+- **Keyboard Support**: Full keyboard input support
+- **Delete Function**: Remove last digit
+- **Clear Function**: Reset calculator
+- **Responsive Design**: Works on desktop and mobile
+- **Clean UI**: Modern, gradient design
 
 ## Getting Started
 
@@ -18,12 +18,31 @@ Simply open `index.html` in your web browser. No installation or build process r
 
 ## How to Use
 
-1. **Choose a Shape**: Select from circles, squares, triangles, hexagons, stars, or mixed
-2. **Adjust Settings**: Use the sliders to control density, size, and spacing
-3. **Pick Colors**: Choose from various color schemes
-4. **Add Effects**: Enable animation or symmetry
-5. **Generate**: Click "Generate Pattern" to create your design
-6. **Export**: Save your pattern as a PNG image
+### Mouse/Touch:
+- Click number buttons to enter numbers
+- Click operator buttons (+, −, ×, ÷) to select operation
+- Click = to calculate result
+- Click C to clear
+- Click DEL to delete last digit
+- Click % to convert to percentage
+
+### Keyboard:
+- `0-9` and `.` for numbers
+- `+`, `-`, `*`, `/` for operations
+- `Enter` or `=` to calculate
+- `Escape` to clear
+- `Backspace` to delete
+- `%` for percentage
+
+## Project Structure
+
+```
+demoincubator/
+├── index.html       # HTML structure
+├── styles.css       # Styling
+├── calculator.js    # Calculator logic
+└── README.md        # This file
+```
 
 ## Demo Tasks for Claude Code
 
@@ -31,85 +50,87 @@ This project is designed to help you explore Claude Code's capabilities. Try the
 
 ### Beginner Tasks
 
-1. **Add a new color scheme**
-   - Task: "Add a 'neon' color scheme with bright, vibrant colors"
-   - Files to modify: `js/colors.js`, `index.html`
+1. **Add a square root button**
+   - Task: "Add a square root (√) button and functionality"
+   - Files to modify: `index.html`, `calculator.js`
 
-2. **Fix the gradient bug**
-   - Task: "Fix the bug where gradient color scheme sometimes produces all black shapes"
-   - File to investigate: `js/colors.js:18-23`
+2. **Add calculation history**
+   - Task: "Display the last 5 calculations below the calculator"
+   - Files to modify: `index.html`, `styles.css`, `calculator.js`
 
-3. **Add keyboard shortcuts**
-   - Task: "Add keyboard shortcut 'G' to generate a new pattern and 'C' to clear the canvas"
-   - File to modify: `js/controls.js`
+3. **Change color theme**
+   - Task: "Change the calculator to a dark theme with green accents"
+   - File to modify: `styles.css`
+
+4. **Add button click animation**
+   - Task: "Add a ripple effect when buttons are clicked"
+   - Files to modify: `styles.css`, `calculator.js`
 
 ### Intermediate Tasks
 
-4. **Add a new shape**
-   - Task: "Add a pentagon shape to the shape library"
-   - Files to modify: `js/shapes.js`, `index.html`
+5. **Add scientific calculator mode**
+   - Task: "Add a toggle to switch between basic and scientific mode with sin, cos, tan functions"
+   - Files to modify: All files
 
-5. **Implement rotation**
-   - Task: "Add the ability to rotate shapes randomly or by a fixed angle"
-   - Files to modify: `js/shapes.js`, `js/generator.js`, `index.html`, `js/controls.js`
+6. **Add memory functions**
+   - Task: "Implement M+, M-, MR, MC (memory add, subtract, recall, clear) buttons"
+   - Files to modify: `index.html`, `calculator.js`
 
-6. **Add undo functionality**
-   - Task: "Implement an undo feature that restores the previous pattern"
-   - Files to modify: `js/generator.js`, `js/controls.js`, `index.html`
+7. **Fix division by zero**
+   - Task: "Handle division by zero gracefully with an error message"
+   - File to investigate: `calculator.js:60-74`
 
-7. **Fix export bug on retina displays**
-   - Task: "Fix the PNG export to have correct dimensions on high-DPI displays"
-   - File to investigate: `js/generator.js:82-86`
+8. **Add expression preview**
+   - Task: "Show the full expression being built (e.g., '5 + 3 × 2') before calculating"
+   - Files to modify: `calculator.js`, `styles.css`
 
 ### Advanced Tasks
 
-8. **Optimize performance**
-   - Task: "Fix the performance issue where the entire canvas redraws on every control change"
-   - File to investigate: `js/generator.js`
+9. **Add unit converter**
+   - Task: "Add a tab/mode for unit conversion (length, weight, temperature)"
+   - Files to modify: All files
 
-9. **Add pattern mirroring**
-   - Task: "Implement a mirroring mode that creates kaleidoscope-like patterns with 4-way symmetry"
-   - Files to modify: `js/generator.js`, `index.html`, `js/controls.js`
+10. **Implement calculation history with localStorage**
+    - Task: "Save calculation history to localStorage and display it in a sidebar"
+    - Files to modify: `index.html`, `styles.css`, `calculator.js`
 
-10. **Refactor generator**
-    - Task: "Refactor generator.js to separate concerns - split rendering, animation, and state management"
-    - File to refactor: `js/generator.js`
+11. **Add graphing capability**
+    - Task: "Add a simple function grapher for equations like y = 2x + 3"
+    - Files to modify: All files, may need canvas
 
-11. **Add SVG export**
-    - Task: "Implement SVG export in addition to PNG export"
-    - Files to modify: `js/generator.js`, `index.html`, `js/controls.js`
+12. **Refactor to modules**
+    - Task: "Refactor calculator.js into ES6 modules (Calculator class, UI handler, event handler)"
+    - File to refactor: `calculator.js`
 
-## Project Structure
+13. **Add multiple themes**
+    - Task: "Implement a theme switcher with 3-5 different color schemes"
+    - Files to modify: `index.html`, `styles.css`, `calculator.js`
 
-```
-demoincubator/
-├── index.html           # Main HTML with canvas and controls
-├── css/
-│   └── styles.css       # UI styling
-├── js/
-│   ├── app.js           # Application initialization
-│   ├── generator.js     # Pattern generation logic
-│   ├── shapes.js        # Shape drawing functions
-│   ├── colors.js        # Color scheme generators
-│   └── controls.js      # UI event handlers
-├── data/
-│   └── presets.js       # Pattern presets
-└── README.md            # This file
-```
+## Known Enhancement Opportunities
 
-## Known Issues (Great for Bug Fixing Practice!)
+- No calculation history tracking
+- Division by zero not handled
+- No scientific functions
+- No memory functions
+- No undo/redo capability
+- Single theme only
+- No parentheses support for complex expressions
 
-- **Bug**: Gradient color scheme occasionally produces all-black shapes
-- **Bug**: PNG export has incorrect dimensions on retina/high-DPI displays
-- **Performance**: Entire canvas redraws on every control change (inefficient)
-- **Missing Feature**: No undo/redo functionality
-- **Code Smell**: Pattern generation logic could be more modular
+## Code Architecture
+
+The calculator uses a clean class-based architecture:
+
+- **Calculator Class**: Manages state and computation logic
+- **Event Listeners**: Handle user input (clicks and keyboard)
+- **Display Update**: Renders current state to DOM
+
+This makes it easy to extend with new features!
 
 ## Technologies Used
 
-- HTML5 Canvas API
-- Vanilla JavaScript (ES6+)
-- CSS3
+- HTML5
+- CSS3 (Grid, Flexbox, Gradients)
+- Vanilla JavaScript (ES6 Classes)
 
 ## License
 
