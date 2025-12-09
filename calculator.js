@@ -1,3 +1,4 @@
+// Calculator class for handling arithmetic operations
 class Calculator {
     constructor(previousOperandElement, currentOperandElement) {
         this.previousOperandElement = previousOperandElement;
