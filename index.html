@@ -3,43 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Calculator</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Jeremy is Cool</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+
+        .message {
+            font-size: 4rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            padding: 2rem;
+        }
+    </style>
 </head>
 <body>
-    <div class="calculator">
-        <div class="display">
-            <div class="previous-operand" id="previousOperand"></div>
-            <div class="current-operand" id="currentOperand">0</div>
-        </div>
-
-        <div class="buttons">
-            <button class="btn btn-function" data-action="clear">C</button>
-            <button class="btn btn-function" data-action="delete">DEL</button>
-            <button class="btn btn-function" data-action="percent">%</button>
-            <button class="btn btn-operator" data-operator="/">÷</button>
-
-            <button class="btn btn-number" data-number="7">7</button>
-            <button class="btn btn-number" data-number="8">8</button>
-            <button class="btn btn-number" data-number="9">9</button>
-            <button class="btn btn-operator" data-operator="*">×</button>
-
-            <button class="btn btn-number" data-number="4">4</button>
-            <button class="btn btn-number" data-number="5">5</button>
-            <button class="btn btn-number" data-number="6">6</button>
-            <button class="btn btn-operator" data-operator="-">−</button>
-
-            <button class="btn btn-number" data-number="1">1</button>
-            <button class="btn btn-number" data-number="2">2</button>
-            <button class="btn btn-number" data-number="3">3</button>
-            <button class="btn btn-operator" data-operator="+">+</button>
-
-            <button class="btn btn-number btn-zero" data-number="0">0</button>
-            <button class="btn btn-number" data-number=".">.</button>
-            <button class="btn btn-equals" data-action="equals">=</button>
-        </div>
+    <div class="message">
+        Jeremy is cool
     </div>
-
-    <script src="calculator.js"></script>
 </body>
 </html>
